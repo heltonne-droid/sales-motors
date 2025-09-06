@@ -6,7 +6,6 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
 
 ## Run Locally
 
@@ -19,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/temp/1
 3. Run the app:
    `npm run dev`
 "# sales-motors" 
+
